@@ -1,0 +1,24 @@
+{
+  "name": "ZAMIN MODS PIN DOWNLOADER",
+  "short_name": "ZAMIN PIN",
+  "description": "Paste a Pinterest link and download your video.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080812",
+  "theme_color": "#080812",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
